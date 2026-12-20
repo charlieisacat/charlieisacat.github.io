@@ -10,12 +10,11 @@ redirect_from:
 **Email: haoxiaoyu@mail.ustc.edu.cn**
 
 
-Hi! I am Xiaoyu Hao, a final-year Ph.D. student in Computer Science and Technology at the University of Science and Technology of China (USTC), advised by Prof. [Hong An](https://acsa.ustc.edu.cn/).
-I received my Bachelor’s degree in Software Engineering from University of Electronic Science and Technology of China (UESTC) in 2018. 
+Hi! I am Xiaoyu Hao. I received my Ph.D. degree in Computer Science and Technology from the University of Science and Technology of China (USTC) in 2026, under the supervision of Prof. Hong An.
+I received my B.Eng. degree in Software Engineering from the University of Electronic Science and Technology of China (UESTC) in 2018.
 My research interests include **Computer Architecture**, **Processor (CPU/NPU) Performance Modeling**, and **High-Performance Computing**.
 
-
-<div style="padding: 15px; border-left: 5px solid #007acc; background-color: #f0f7ff; border-radius: 4px; color: #333;">
+<!-- <div style="padding: 15px; border-left: 5px solid #007acc; background-color: #f0f7ff; border-radius: 4px; color: #333;">
     <strong>💡 Job Seeking:</strong><br>
     I am actively seeking job opportunities in the industry. If my research and experience align with your team, please contact me. Thank you!<br><br>
     我正在寻找业界的工作，如果您对我的研究方向感兴趣请联系我，谢谢!
@@ -23,7 +22,11 @@ My research interests include **Computer Architecture**, **Processor (CPU/NPU) P
 
 You can find my Chinese CV here: [Xiaoyu Hao's CV](../assets/hxy_cv.pdf)
 
-中文简历: [Xiaoyu Hao's CV](../assets/hxy_cv.pdf)
+中文简历: [Xiaoyu Hao's CV](../assets/hxy_cv.pdf) -->
+
+<div style="padding: 15px; border-left: 5px solid #007acc; background-color: #f0f7ff; border-radius: 4px; color: #333;">
+    Next Move: ARM China
+</div>
 
 Selected Publications
 ---
@@ -62,4 +65,4 @@ Research Projects
 
 
 
-*Last Modified: 2026.07.30*
+*Last Modified: 2026.12.20*
