@@ -10,7 +10,7 @@ redirect_from:
 **Email: haoxiaoyu@mail.ustc.edu.cn**
 
 
-Hi! I am Xiaoyu Hao. I received my Ph.D. degree in Computer Science and Technology from the University of Science and Technology of China (USTC) in 2026, under the supervision of Prof. Hong An.
+Hi! I am Xiaoyu Hao. I received my Ph.D. degree in Computer Science and Technology from the University of Science and Technology of China (USTC) in 2026, under the supervision of Prof. [Hong An](https://acsa.ustc.edu.cn/).
 I received my B.Eng. degree in Software Engineering from the University of Electronic Science and Technology of China (UESTC) in 2018.
 My research interests include **Computer Architecture**, **Processor (CPU/NPU) Performance Modeling**, and **High-Performance Computing**.
 
