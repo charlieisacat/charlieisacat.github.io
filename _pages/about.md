@@ -24,9 +24,9 @@ You can find my Chinese CV here: [Xiaoyu Hao's CV](../assets/hxy_cv.pdf)
 
 中文简历: [Xiaoyu Hao's CV](../assets/hxy_cv.pdf) -->
 
-<div style="padding: 15px; border-left: 5px solid #007acc; background-color: #f0f7ff; border-radius: 4px; color: #333;">
+<!-- <div style="padding: 15px; border-left: 5px solid #007acc; background-color: #f0f7ff; border-radius: 4px; color: #333;">
     Next Move: ARM China
-</div>
+</div> -->
 
 Selected Publications
 ---
